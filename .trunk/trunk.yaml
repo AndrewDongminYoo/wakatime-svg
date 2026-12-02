@@ -24,6 +24,7 @@ lint:
       commands:
         - name: upgrade
           enabled: true
+          cache_results: false
     - name: trufflehog
       commands:
         - name: lint
@@ -46,7 +47,7 @@ lint:
     - actionlint@1.7.12
     - bandit@1.9.4
     - black@26.10.1
-    - checkov@3.4.11
+    - checkov@3.4.14
     - git-diff-check
     - isort@9.0.2
     - markdownlint@0.50.1
