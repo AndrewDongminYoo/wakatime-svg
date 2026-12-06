@@ -10,8 +10,8 @@ cli:
 plugins:
   sources:
     - id: trunk
-      ref: v1.11.0
-      uri: https://github.com/trunk-io/plugins
+      ref: v1.11.0-fork.4
+      uri: https://github.com/AndrewDongminYoo/trunk-plugins
 # Many linters and tools depend on runtimes - configure them here. (https://docs.trunk.io/runtimes)
 runtimes:
   enabled:
@@ -54,7 +54,7 @@ lint:
     - osv-scanner@2.7.1
     - oxipng@10.2.1
     - pinact@4.1.1!
-    - prettier@3.10.1
+    - prettier@3.10.2
     - ruff@0.17.6
     - taplo@0.10.0
     - trufflehog@3.100.1
